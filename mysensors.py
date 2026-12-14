@@ -19,6 +19,7 @@ SENSORS += (
     Sensor(643, "UPS load power", WATT, -1),
 )
 
+# where these values are from and why there are definitly RAM values ?
 from sunsynk.rwsensors import NumberRWSensor, SelectRWSensor
 SENSORS += (
     SelectRWSensor(1100, "RC mode", options={0: "Uit", 1: "Aan"}),
